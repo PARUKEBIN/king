@@ -2,37 +2,39 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>KPRCAS Login</title>
+    <title>Login Page</title>
+
     <style>
         body {
             font-family: Arial, sans-serif;
-            background: #f2f2f2;
+            background-color: #f2f2f2;
             display: flex;
             justify-content: center;
             align-items: center;
             height: 100vh;
+            margin: 0;
         }
 
-        .login-container {
+        .login-box {
             background: #ffffff;
             padding: 30px;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
             width: 320px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
             text-align: center;
         }
 
-        .login-container img {
+        .login-box img {
             width: 150px;
             margin-bottom: 15px;
         }
 
-        .login-container h2 {
+        .login-box h2 {
             margin-bottom: 20px;
-            color: #2c5aa0;
+            color: #333;
         }
 
-        .login-container input {
+        .login-box input {
             width: 100%;
             padding: 10px;
             margin: 8px 0;
@@ -40,10 +42,10 @@
             border-radius: 5px;
         }
 
-        .login-container button {
+        .login-box button {
             width: 100%;
             padding: 10px;
-            background: #2c5aa0;
+            background-color: #2c5aa0;
             color: white;
             border: none;
             border-radius: 5px;
@@ -51,25 +53,26 @@
             font-size: 16px;
         }
 
-        .login-container button:hover {
-            background: #1f437a;
+        .login-box button:hover {
+            background-color: #1f437a;
         }
 
-        .login-container p {
+        .login-box p {
             margin-top: 15px;
         }
 
-        .login-container a {
-            color: #2c5aa0;
+        .login-box a {
             text-decoration: none;
+            color: #2c5aa0;
         }
     </style>
 </head>
 <body>
 
-    <div class="login-container">
-        <!-- Logo -->
-        <img src="kprcas-logo.png" alt="KPRCAS Logo">
+    <div class="login-box">
+
+        <!-- LOGO -->
+        <img src="html.jpeg" alt="Logo">
 
         <h2>Login</h2>
 
@@ -80,6 +83,7 @@
         </form>
 
         <p>Don't have an account? <a href="#">Sign up</a></p>
+
     </div>
 
 </body>
